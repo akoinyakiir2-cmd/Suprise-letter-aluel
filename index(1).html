@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aluel Kunjok ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;display:grid;place-items:center;overflow-x:hidden;background:radial-gradient(circle at top,#8f1d45,#3b071f 65%,#210313)}
+.wrap{width:min(92%,620px);padding:28px 0;position:relative;z-index:1}
+.card{background:rgba(255,245,248,.96);color:#5b1830;border-radius:24px;padding:30px 25px;text-align:center;box-shadow:0 18px 60px #16000c88}
+.heart{font-size:54px;animation:pulse 1.3s infinite}
+h1{font-size:clamp(27px,7vw,40px);margin:12px 0;color:#a21e50}
+.sub{font-size:17px;line-height:1.6}
+button{border:0;border-radius:30px;background:#b51f57;color:white;padding:14px 24px;font-size:16px;font-weight:bold;margin:20px 0 5px;cursor:pointer;box-shadow:0 7px 18px #8e174655}
+button:active{transform:scale(.97)}
+.letter{display:none;text-align:left;line-height:1.8;font-size:18px;margin-top:22px;animation:open .9s ease both}
+.letter.show{display:block}
+.sign{text-align:right;font-weight:bold;color:#a21e50;margin-top:20px}
+.foot{font-size:13px;color:#8d5368;margin-top:20px}
+.float{position:fixed;bottom:-40px;opacity:.75;animation:rise linear infinite;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.16)}}
+@keyframes open{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main class="card">
+    <div class="heart">❤️</div>
+    <h1>To Aluel Kunjok</h1>
+    <p class="sub">A little surprise, made with love, just for you.</p>
+    <button id="openBtn" type="button">Open your love letter 💌</button>
+    <section class="letter" id="letter">
+      <p>My dearest Aluel,</p>
+      <p>I wanted to make something special just for you, because you deserve to be reminded of how much you mean to me.</p>
+      <p>You bring a kind of happiness into my life that words cannot fully explain. I appreciate you, I cherish you, and I am grateful for every moment and every memory we share.</p>
+      <p>No matter what today brings, I hope this little letter makes you smile and reminds you that you have a special place in my heart.</p>
+      <p>Thank you for being you. I look forward to making many more beautiful memories together.</p>
+      <p class="sign">With all my love, always.<br>Lual ❤️</p>
+    </section>
+    <div class="foot">Made especially for you ❤️</div>
+  </main>
+</div>
+<script>
+document.getElementById('openBtn').addEventListener('click',function(){
+  document.getElementById('letter').classList.add('show');
+  this.textContent='A letter from Lual ❤️';
+  this.disabled=true;
+});
+const symbols=['❤️','💕','🌹','✨'];
+for(let i=0;i<22;i++){
+  const el=document.createElement('span');
+  el.className='float';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.animationDuration=(7+Math.random()*9)+'s';
+  el.style.animationDelay=(Math.random()*-14)+'s';
+  el.style.fontSize=(16+Math.random()*22)+'px';
+  document.body.appendChild(el);
+}
+</script>
+</body>
+</html>
